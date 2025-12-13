@@ -1,0 +1,98 @@
+
+
+Version:	3.50
+CmdLine:	C:\Users\ASUS\myLab\snake\snakeGame.exe --l4j-debug
+JNI:		No
+WOW64:		Yes
+Working dir:	C:\Users\ASUS\myLab\snake\.
+Requires JDK:	No
+Requires 64-Bit: No
+Java min ver:	
+Java max ver:	
+Substitute:	JAVA_HOME = 
+Substitute:	PATH = C:\Program Files\WindowsApps\Microsoft.PowerShell_7.3.5.0_x64__8wekyb3d8bbwe;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\Meson\;C:\Program Files\nodejs\;C:\Langs\Strawberry\c\bin;C:\Langs\Strawberry\perl\site\bin;C:\Langs\Strawberry\perl\bin;D:\MATLAB\R2012b\runtime\win64;D:\MATLAB\R2012b\bin;C:\Users\ASUS\AppData\Local\Microsoft\WindowsApps;C:\Users\ASUS\AppData\Local\GitHubDesktop\bin;C:\ffmpeg-2022-09-22-git-af919cf780-full_build\bin;C:\Users\ASUS\AppData\Local\Programs\MiKTeX\miktex\bin\x64\;C:\Program Files\Vim\vim90;D:\apache\NetBeans-13\netbeans\bin;C:\Users\ASUS\AppData\Local\SumatraPDF;C:\Users\ASUS\AppData\Roaming\npm;C:\Langs\Java\jdk-19\bin;C:\msys64;C:\png2ico-win-2002-12-08\png2ico;C:\Langs\Java\openjfx-13_windows-x64_bin-sdk\javafx-sdk-13\bin;C:\Langs\cs;D:\SimpleMind 1.30.0;D:\Everything-1.4.1.1022.x64;C:\Users\ASUS\AppData\Local\Google\Chrome\Application;C:\Program Files (x86)\Microsoft\Edge\Application;C:\Program Files\Mozilla Firefox;C:\Langs\kotlin-compiler-1.9.0\kotlinc\bin;D:\JetBrains\IntelliJ IDEA 2023.1.4\bin;C:\Program Files\7-Zip;D:\Andriod\Sdk\cmdline-tools\9.0\bin;C:\Program Files\Git\usr\bin;C:\msys64\usr\bin;C:\Program Files\Neovim\bin;C:\Langs\Java\jdk-19\bin
+JRE paths:	;C:\Program Files\WindowsApps\Microsoft.PowerShell_7.3.5.0_x64__8wekyb3d8bbwe;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\Meson\;C:\Program Files\nodejs\;C:\Langs\Strawberry\c\bin;C:\Langs\Strawberry\perl\site\bin;C:\Langs\Strawberry\perl\bin;D:\MATLAB\R2012b\runtime\win64;D:\MATLAB\R2012b\bin;C:\Users\ASUS\AppData\Local\Microsoft\WindowsApps;C:\Users\ASUS\AppData\Local\GitHubDesktop\bin;C:\ffmpeg-2022-09-22-git-af919cf780-full_build\bin;C:\Users\ASUS\AppData\Local\Programs\MiKTeX\miktex\bin\x64\;C:\Program Files\Vim\vim90;D:\apache\NetBeans-13\netbeans\bin;C:\Users\ASUS\AppData\Local\SumatraPDF;C:\Users\ASUS\AppData\Roaming\npm;C:\Langs\Java\jdk-19\bin;C:\msys64;C:\png2ico-win-2002-12-08\png2ico;C:\Langs\Java\openjfx-13_windows-x64_bin-sdk\javafx-sdk-13\bin;C:\Langs\cs;D:\SimpleMind 1.30.0;D:\Everything-1.4.1.1022.x64;C:\Users\ASUS\AppData\Local\Google\Chrome\Application;C:\Program Files (x86)\Microsoft\Edge\Application;C:\Program Files\Mozilla Firefox;C:\Langs\kotlin-compiler-1.9.0\kotlinc\bin;D:\JetBrains\IntelliJ IDEA 2023.1.4\bin;C:\Program Files\7-Zip;D:\Andriod\Sdk\cmdline-tools\9.0\bin;C:\Program Files\Git\usr\bin;C:\msys64\usr\bin;C:\Program Files\Neovim\bin;C:\Langs\Java\jdk-19\bin
+Check launcher:	C:\Program Files\WindowsApps\Microsoft.PowerShell_7.3.5.0_x64__8wekyb3d8bbwe\bin\javaw.exe (not found)
+Check launcher:	C:\Program Files\Common Files\Oracle\Java\javapath\bin\javaw.exe (not found)
+Check launcher:	C:\Windows\system32\bin\javaw.exe (not found)
+Check launcher:	C:\Windows\bin\javaw.exe (not found)
+Check launcher:	C:\Windows\System32\Wbem\bin\javaw.exe (not found)
+Check launcher:	C:\Windows\System32\WindowsPowerShell\v1.0\bin\javaw.exe (not found)
+Check launcher:	C:\Windows\System32\OpenSSH\bin\javaw.exe (not found)
+Check launcher:	C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common\bin\javaw.exe (not found)
+Check launcher:	C:\WINDOWS\system32\bin\javaw.exe (not found)
+Check launcher:	C:\WINDOWS\bin\javaw.exe (not found)
+Check launcher:	C:\WINDOWS\System32\Wbem\bin\javaw.exe (not found)
+Check launcher:	C:\WINDOWS\System32\WindowsPowerShell\v1.0\bin\javaw.exe (not found)
+Check launcher:	C:\WINDOWS\System32\OpenSSH\bin\javaw.exe (not found)
+Check launcher:	C:\Program Files\Git\cmd\bin\javaw.exe (not found)
+Check launcher:	C:\Program Files\Meson\bin\javaw.exe (not found)
+Check launcher:	C:\Program Files\nodejs\bin\javaw.exe (not found)
+Check launcher:	C:\Langs\Strawberry\c\bin\javaw.exe (not found)
+Check launcher:	C:\Langs\Strawberry\perl\site\bin\javaw.exe (not found)
+Check launcher:	C:\Langs\Strawberry\perl\bin\javaw.exe (not found)
+Check launcher:	D:\MATLAB\R2012b\runtime\win64\bin\javaw.exe (not found)
+Check launcher:	D:\MATLAB\R2012b\bin\javaw.exe (not found)
+Check launcher:	C:\Users\ASUS\AppData\Local\Microsoft\WindowsApps\bin\javaw.exe (not found)
+Check launcher:	C:\Users\ASUS\AppData\Local\GitHubDesktop\bin\javaw.exe (not found)
+Check launcher:	C:\ffmpeg-2022-09-22-git-af919cf780-full_build\bin\javaw.exe (not found)
+Check launcher:	C:\Users\ASUS\AppData\Local\Programs\MiKTeX\miktex\bin\x64\bin\javaw.exe (not found)
+Check launcher:	C:\Program Files\Vim\vim90\bin\javaw.exe (not found)
+Check launcher:	D:\apache\NetBeans-13\netbeans\bin\javaw.exe (not found)
+Check launcher:	C:\Users\ASUS\AppData\Local\SumatraPDF\bin\javaw.exe (not found)
+Check launcher:	C:\Users\ASUS\AppData\Roaming\npm\bin\javaw.exe (not found)
+Check launcher:	C:\Langs\Java\jdk-19\bin\javaw.exe (OK)
+Version string: 1.019.000_001 / 64-Bit (OK)
+Launcher:	C:\Langs\Java\jdk-19\bin\javaw.exe
+Launcher args:	-jar "C:\Users\ASUS\myLab\snake\snakeGame.exe"
+Args length:	46/32768 chars
+Exit code:	0
+
+
+Version:	3.50
+CmdLine:	C:\Users\ASUS\myLab\snake\snakeGame.exe --l4j-debug
+JNI:		No
+WOW64:		Yes
+Working dir:	C:\Users\ASUS\myLab\snake\.
+Requires JDK:	No
+Requires 64-Bit: No
+Java min ver:	
+Java max ver:	
+Substitute:	JAVA_HOME = 
+Substitute:	PATH = C:\Program Files\WindowsApps\Microsoft.PowerShell_7.3.5.0_x64__8wekyb3d8bbwe;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\Meson\;C:\Program Files\nodejs\;C:\Langs\Strawberry\c\bin;C:\Langs\Strawberry\perl\site\bin;C:\Langs\Strawberry\perl\bin;D:\MATLAB\R2012b\runtime\win64;D:\MATLAB\R2012b\bin;C:\Users\ASUS\AppData\Local\Microsoft\WindowsApps;C:\Users\ASUS\AppData\Local\GitHubDesktop\bin;C:\ffmpeg-2022-09-22-git-af919cf780-full_build\bin;C:\Users\ASUS\AppData\Local\Programs\MiKTeX\miktex\bin\x64\;C:\Program Files\Vim\vim90;D:\apache\NetBeans-13\netbeans\bin;C:\Users\ASUS\AppData\Local\SumatraPDF;C:\Users\ASUS\AppData\Roaming\npm;C:\Langs\Java\jdk-19\bin;C:\msys64;C:\png2ico-win-2002-12-08\png2ico;C:\Langs\Java\openjfx-13_windows-x64_bin-sdk\javafx-sdk-13\bin;C:\Langs\cs;D:\SimpleMind 1.30.0;D:\Everything-1.4.1.1022.x64;C:\Users\ASUS\AppData\Local\Google\Chrome\Application;C:\Program Files (x86)\Microsoft\Edge\Application;C:\Program Files\Mozilla Firefox;C:\Langs\kotlin-compiler-1.9.0\kotlinc\bin;D:\JetBrains\IntelliJ IDEA 2023.1.4\bin;C:\Program Files\7-Zip;D:\Andriod\Sdk\cmdline-tools\9.0\bin;C:\Program Files\Git\usr\bin;C:\msys64\usr\bin;C:\Program Files\Neovim\bin;C:\Langs\Java\jdk-19\bin
+JRE paths:	;C:\Program Files\WindowsApps\Microsoft.PowerShell_7.3.5.0_x64__8wekyb3d8bbwe;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\Meson\;C:\Program Files\nodejs\;C:\Langs\Strawberry\c\bin;C:\Langs\Strawberry\perl\site\bin;C:\Langs\Strawberry\perl\bin;D:\MATLAB\R2012b\runtime\win64;D:\MATLAB\R2012b\bin;C:\Users\ASUS\AppData\Local\Microsoft\WindowsApps;C:\Users\ASUS\AppData\Local\GitHubDesktop\bin;C:\ffmpeg-2022-09-22-git-af919cf780-full_build\bin;C:\Users\ASUS\AppData\Local\Programs\MiKTeX\miktex\bin\x64\;C:\Program Files\Vim\vim90;D:\apache\NetBeans-13\netbeans\bin;C:\Users\ASUS\AppData\Local\SumatraPDF;C:\Users\ASUS\AppData\Roaming\npm;C:\Langs\Java\jdk-19\bin;C:\msys64;C:\png2ico-win-2002-12-08\png2ico;C:\Langs\Java\openjfx-13_windows-x64_bin-sdk\javafx-sdk-13\bin;C:\Langs\cs;D:\SimpleMind 1.30.0;D:\Everything-1.4.1.1022.x64;C:\Users\ASUS\AppData\Local\Google\Chrome\Application;C:\Program Files (x86)\Microsoft\Edge\Application;C:\Program Files\Mozilla Firefox;C:\Langs\kotlin-compiler-1.9.0\kotlinc\bin;D:\JetBrains\IntelliJ IDEA 2023.1.4\bin;C:\Program Files\7-Zip;D:\Andriod\Sdk\cmdline-tools\9.0\bin;C:\Program Files\Git\usr\bin;C:\msys64\usr\bin;C:\Program Files\Neovim\bin;C:\Langs\Java\jdk-19\bin
+Check launcher:	C:\Program Files\WindowsApps\Microsoft.PowerShell_7.3.5.0_x64__8wekyb3d8bbwe\bin\javaw.exe (not found)
+Check launcher:	C:\Program Files\Common Files\Oracle\Java\javapath\bin\javaw.exe (not found)
+Check launcher:	C:\Windows\system32\bin\javaw.exe (not found)
+Check launcher:	C:\Windows\bin\javaw.exe (not found)
+Check launcher:	C:\Windows\System32\Wbem\bin\javaw.exe (not found)
+Check launcher:	C:\Windows\System32\WindowsPowerShell\v1.0\bin\javaw.exe (not found)
+Check launcher:	C:\Windows\System32\OpenSSH\bin\javaw.exe (not found)
+Check launcher:	C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common\bin\javaw.exe (not found)
+Check launcher:	C:\WINDOWS\system32\bin\javaw.exe (not found)
+Check launcher:	C:\WINDOWS\bin\javaw.exe (not found)
+Check launcher:	C:\WINDOWS\System32\Wbem\bin\javaw.exe (not found)
+Check launcher:	C:\WINDOWS\System32\WindowsPowerShell\v1.0\bin\javaw.exe (not found)
+Check launcher:	C:\WINDOWS\System32\OpenSSH\bin\javaw.exe (not found)
+Check launcher:	C:\Program Files\Git\cmd\bin\javaw.exe (not found)
+Check launcher:	C:\Program Files\Meson\bin\javaw.exe (not found)
+Check launcher:	C:\Program Files\nodejs\bin\javaw.exe (not found)
+Check launcher:	C:\Langs\Strawberry\c\bin\javaw.exe (not found)
+Check launcher:	C:\Langs\Strawberry\perl\site\bin\javaw.exe (not found)
+Check launcher:	C:\Langs\Strawberry\perl\bin\javaw.exe (not found)
+Check launcher:	D:\MATLAB\R2012b\runtime\win64\bin\javaw.exe (not found)
+Check launcher:	D:\MATLAB\R2012b\bin\javaw.exe (not found)
+Check launcher:	C:\Users\ASUS\AppData\Local\Microsoft\WindowsApps\bin\javaw.exe (not found)
+Check launcher:	C:\Users\ASUS\AppData\Local\GitHubDesktop\bin\javaw.exe (not found)
+Check launcher:	C:\ffmpeg-2022-09-22-git-af919cf780-full_build\bin\javaw.exe (not found)
+Check launcher:	C:\Users\ASUS\AppData\Local\Programs\MiKTeX\miktex\bin\x64\bin\javaw.exe (not found)
+Check launcher:	C:\Program Files\Vim\vim90\bin\javaw.exe (not found)
+Check launcher:	D:\apache\NetBeans-13\netbeans\bin\javaw.exe (not found)
+Check launcher:	C:\Users\ASUS\AppData\Local\SumatraPDF\bin\javaw.exe (not found)
+Check launcher:	C:\Users\ASUS\AppData\Roaming\npm\bin\javaw.exe (not found)
+Check launcher:	C:\Langs\Java\jdk-19\bin\javaw.exe (OK)
+Version string: 1.019.000_001 / 64-Bit (OK)
+Launcher:	C:\Langs\Java\jdk-19\bin\javaw.exe
+Launcher args:	-jar "C:\Users\ASUS\myLab\snake\snakeGame.exe"
+Args length:	46/32768 chars
+Exit code:	0
